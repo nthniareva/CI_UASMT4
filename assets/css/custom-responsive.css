@@ -1,0 +1,192 @@
+/* ============================================
+   CUSTOM RESPONSIVE CSS
+   Sistem Pendaftaran Pasien - RS Online
+   ============================================ */
+
+/* === TABLE RESPONSIVE === */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.table th, .table td {
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+@media (max-width: 768px) {
+    .table th, .table td {
+        font-size: 0.85rem;
+        padding: 0.5rem;
+    }
+}
+
+/* === CARD RESPONSIVE === */
+.card {
+    border-radius: 0.75rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+@media (max-width: 576px) {
+    .card-body {
+        padding: 1rem;
+    }
+    .card .h5 {
+        font-size: 1rem;
+    }
+}
+
+/* === BUTTON RESPONSIVE === */
+@media (max-width: 576px) {
+    .btn {
+        font-size: 0.85rem;
+        padding: 0.4rem 0.75rem;
+    }
+    .btn-block-mobile {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* === FORM RESPONSIVE === */
+@media (max-width: 768px) {
+    .form-control, .form-control-user {
+        font-size: 0.9rem;
+    }
+    .form-control-user {
+        padding: 1rem;
+        height: auto;
+    }
+}
+
+/* === SIDEBAR MOBILE === */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100% !important;
+    }
+    #content-wrapper {
+        margin-left: 0 !important;
+    }
+}
+
+/* === LOGIN/REGISTER PAGE RESPONSIVE === */
+@media (max-width: 768px) {
+    .bg-login-image {
+        display: none !important;
+    }
+    .card.o-hidden .p-5 {
+        padding: 1.5rem !important;
+    }
+    .card.o-hidden h1 {
+        font-size: 1.25rem;
+    }
+}
+
+/* === DASHBOARD CARDS === */
+@media (max-width: 576px) {
+    .border-left-primary,
+    .border-left-success,
+    .border-left-warning,
+    .border-left-danger {
+        border-left-width: 0.2rem !important;
+    }
+    .card .h5 {
+        font-size: 1.1rem !important;
+    }
+    .fa-2x {
+        font-size: 1.5em !important;
+    }
+}
+
+/* === HEADING RESPONSIVE === */
+@media (max-width: 576px) {
+    h1.h3 { font-size: 1.25rem; }
+    h1.h4 { font-size: 1.1rem; }
+    h5 { font-size: 1rem; }
+}
+
+/* === BADGE STATUS === */
+.badge-status {
+    padding: 0.4em 0.7em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+}
+
+/* === ALERT === */
+.alert {
+    border-radius: 0.5rem;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* === SMOOTH SCROLL === */
+html {
+    scroll-behavior: smooth;
+}
+
+/* === LOADER UTILITY === */
+.btn-loading {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+/* === MOBILE TABLE STACK (untuk table sangat kecil) === */
+@media (max-width: 480px) {
+    .table-stack thead {
+        display: none;
+    }
+    .table-stack tr {
+        display: block;
+        margin-bottom: 0.75rem;
+        border: 1px solid #e3e6f0;
+        border-radius: 0.5rem;
+        padding: 0.5rem;
+    }
+    .table-stack td {
+        display: block;
+        text-align: right;
+        padding: 0.5rem;
+        border: none;
+        position: relative;
+        padding-left: 50%;
+    }
+    .table-stack td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0.5rem;
+        font-weight: 600;
+        text-align: left;
+    }
+}
+
+/* === IMAGE RESPONSIVE === */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* === TOPBAR MOBILE === */
+@media (max-width: 576px) {
+    .topbar .navbar-brand,
+    .topbar .nav-item .dropdown-item {
+        font-size: 0.85rem;
+    }
+}
+
+/* === PRINT STYLES (untuk laporan PDF) === */
+@media print {
+    .sidebar, .topbar, .btn, .no-print {
+        display: none !important;
+    }
+    body {
+        padding: 0 !important;
+        background: white !important;
+    }
+}
